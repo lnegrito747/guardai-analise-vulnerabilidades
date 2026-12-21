@@ -66,8 +66,8 @@ Isso permite comparar diferentes casos de vulnerabilidade de forma objetiva, al�
 1. Instale o **Hermes** conforme a documentação indicada no repositório base.
 2. Clone o seu repositório (ou baixe como ZIP):
    ```bash
-   git clone https://github.com/Inegrito747/dio-agent.git
-   cd dio-agent
+   git clone https://github.com/lnegrito747/guardai-analise-vulnerabilidades.git
+cd guardai-analise-vulnerabilidades
    ```
 3. **Importante:** abra o terminal **já dentro da pasta do projeto** — se o Hermes for iniciado em outro diretório, ele não encontrará os arquivos da skill, da persona e da base de conhecimento.
 4. Inicie o Hermes:
